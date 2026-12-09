@@ -1,4 +1,59 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Preleap — page not found</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f6f4ef;color:#0b1b2b;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:center;padding:24px}@media (prefers-color-scheme:dark){body{background:#0b1b2b;color:#f6f4ef}}a{color:inherit}</style>
-</head><body><div><h1 style="margin:0 0 8px">This page took a leap.</h1><p><a href="/">Back to Preleap</a></p></div></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preleap — page not found</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1512" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233F6B55'/%3E%3Cpath d='M14 44 C24 14 40 14 50 44' fill='none' stroke='%23F2DFA0' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='44' r='5' fill='%23F2DFA0'/%3E%3C/svg%3E">
+<style>
+/* Style 3b «Стекло», as index.html. Root-absolute font URLs: this page is served for any missing path. */
+@font-face{font-family:"Wix Madefor Display";src:url(/fonts/WixMadeforDisplay.woff) format("woff");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Wix Madefor Text";src:url(/fonts/WixMadeforText.woff) format("woff");font-weight:400 800;font-style:normal;font-display:swap}
+:root{
+  color-scheme:light dark;
+  --display:"Wix Madefor Display",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --text-font:"Wix Madefor Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --background:#F3F1E8;--text-primary:#1F2A24;
+  --primary:#3F6B55;--on-primary:#FFFFFF;--on-primary-container:#2F5846;
+  --card-fill:#FFFFFF99;--rim:#FFFFFFCC;
+  --shadow-card:0 10px 24px rgba(31,42,36,.07);
+  --shadow-button:0 12px 26px rgba(63,107,85,.32);
+  --sky:radial-gradient(80% 46% at 6% 2%,#CDE3D0,#CDE3D000 72%),
+        radial-gradient(70% 40% at 106% 30%,#F7EBBD,#F7EBBD00 70%),
+        radial-gradient(90% 44% at 30% 106%,#D6E7D2,#D6E7D200 70%),
+        #F3F1E8;
+}
+@media (prefers-color-scheme:dark){:root{
+  --background:#0F1512;--text-primary:#F1F3EE;
+  --primary:#9CC4AE;--on-primary:#10201A;--on-primary-container:#9CC4AE;
+  --card-fill:#FFFFFF11;--rim:#FFFFFF1A;
+  --shadow-card:0 0 #0000;--shadow-button:0 0 #0000;
+  --sky:radial-gradient(74% 42% at 100% 0%,#274034,#27403400 72%),
+        radial-gradient(90% 50% at 6% 104%,#40291F,#40291F00 72%),
+        radial-gradient(80% 44% at -4% 22%,#1C3327,#1C332700 70%),
+        #0F1512;
+}}
+*{box-sizing:border-box}
+html{background:var(--background);color:var(--text-primary);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px 16px;font:500 17px/1.55 var(--text-font);text-align:center}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--sky)}
+main{width:100%;max-width:480px;padding:40px 24px;background:var(--card-fill);border:1px solid var(--rim);border-radius:32px;box-shadow:var(--shadow-card)}
+h1{font:800 clamp(30px,7vw,40px)/1.1 var(--display);letter-spacing:-.03em;margin:0 0 24px}
+h1 span{color:var(--on-primary-container)}
+p{margin:0}
+a{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border:1px solid transparent;border-radius:999px;background:var(--primary);color:var(--on-primary);font:700 17px/1.2 var(--display);text-decoration:none;box-shadow:var(--shadow-button)}
+a:hover{text-decoration:underline;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+@media (forced-colors:active){body::before{display:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>This page took a <span>leap.</span></h1>
+  <p><a href="/">Back to Preleap</a></p>
+</main>
+</body>
+</html>
