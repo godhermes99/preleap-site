@@ -5,11 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Preleap: Want a dog? Try life with a pretend one first</title>
 <meta name="description" content="Preleap gives you a pretend dog for 7, 14 or 30 days, on your real schedule. Then see how ready you are, what a dog would cost, and a plan. Coming soon.">
-<link rel="canonical" href="https://preleap.app/">
+<link rel="canonical" href="https://preleap.app/en/">
+<link rel="alternate" hreflang="ru" href="https://preleap.app/ru/">
+<link rel="alternate" hreflang="en" href="https://preleap.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://preleap.app/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Preleap">
-<meta property="og:url" content="https://preleap.app/">
+<meta property="og:url" content="https://preleap.app/en/">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:title" content="Want a dog? Try life with a pretend one first">
 <meta property="og:description" content="Walks at real times, costs at your city's prices, incidents and good moments. Then an honest report and a plan. Coming soon to iPhone and Android.">
 <meta property="og:image" content="https://preleap.app/img/og.jpg">
@@ -22,307 +26,32 @@
 <meta name="theme-color" content="#F3F1E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1512" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='171 171 682 682'%3E%3Crect x='171' y='171' width='682' height='682' rx='150' fill='%233F6B55'/%3E%3Cpath fill='%232F5846' d='M327.4 348.5A84.5 84.5 0 0 1 405.7 258.3L519.2 250.4A193.1 193.1 0 0 1 725.3 429.5A193.1 193.1 0 0 1 546.2 635.6L544.5 635.7A13.8 13.8 0 0 0 531.7 650.4L534.9 696.9L450.1 794.4L443.3 794.9A84.5 84.5 0 0 1 353.1 716.5Z'/%3E%3Cpath fill='%23FAF9F5' fill-rule='evenodd' d='M315.4 330.5A84.5 84.5 0 0 1 393.7 240.3L507.2 232.4A193.1 193.1 0 0 1 713.3 411.5A193.1 193.1 0 0 1 534.2 617.6L532.5 617.7A13.8 13.8 0 0 0 519.7 632.4L522.9 678.9L438.1 776.4L431.3 776.9A84.5 84.5 0 0 1 341.1 698.5ZM501 365.9L516.5 364.8A60.3 60.3 0 0 1 580.9 420.8A60.3 60.3 0 0 1 524.9 485.2L509.4 486.3Z'/%3E%3Cpath fill='%23F2DFA0' fill-rule='evenodd' d='M342.9 328.5A56.9 56.9 0 0 1 395.7 267.8L509.2 259.9A165.5 165.5 0 0 1 685.8 413.4A165.5 165.5 0 0 1 532.3 590.1L503 592.1A13.8 13.8 0 0 0 490.2 606.8L497.3 708.3L463.7 747L429.3 749.4A56.9 56.9 0 0 1 368.6 696.6ZM471.6 340.3L514.6 337.3A87.9 87.9 0 0 1 608.4 418.8A87.9 87.9 0 0 1 526.9 512.7L483.9 515.7Z'/%3E%3Cpath fill='%232F5846' d='M522.9 678.9L438.1 776.4L425.5 701A20.7 20.7 0 0 1 446.5 676.9Z'/%3E%3Cpath fill='%23FAF9F5' d='M522.9 678.9L438.1 776.4L433.2 705.9A20.7 20.7 0 0 1 452.4 683.8Z'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/WixMadeforDisplay.woff" as="font" type="font/woff" crossorigin>
+<script>
+(function () {
+  var have = ["ru","en"];
+  var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+  var code = first.toLowerCase().split("-")[0];
+  if (have.indexOf(code) < 0) code = "en";
+  location.replace("/" + code + "/" + location.search + location.hash);
+})();
+</script>
 <style>
-/* Style 3b «Стекло»: colours from lib/design/tokens/light_palette.dart and dark_palette.dart of the app. */
-@font-face{font-family:"Wix Madefor Display";src:url(fonts/WixMadeforDisplay.woff) format("woff");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Wix Madefor Text";src:url(fonts/WixMadeforText.woff) format("woff");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Golos Text";src:url(fonts/GolosText.woff) format("woff");font-weight:400 900;font-style:normal;font-display:swap}
-:root{
-  color-scheme:light dark;
-  --display:"Wix Madefor Display","Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --text-font:"Wix Madefor Text","Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --num:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --background:#F3F1E8;--outline:#DAD8CB;--outline-strong:#68726A;
-  --text-primary:#1F2A24;--text-secondary:#4F5A53;
-  --primary:#3F6B55;--on-primary:#FFFFFF;--primary-container:#D7E8DC;--on-primary-container:#2F5846;
-  --on-accent-container:#6B2F17;
-  --sun:#F2DFA0;--on-sun:#1F2A24;
-  --card-fill:#FFFFFF99;--simulated-fill:#FFFFFF57;--rim:#FFFFFFCC;
-  --shadow-card:0 10px 24px rgba(31,42,36,.07);
-  --shadow-button:0 12px 26px rgba(63,107,85,.32);
-  /* the day sky: three soft elliptical fades over the base, top layer first */
-  --sky:radial-gradient(80% 46% at 6% 2%,#CDE3D0,#CDE3D000 72%),
-        radial-gradient(70% 40% at 106% 30%,#F7EBBD,#F7EBBD00 70%),
-        radial-gradient(90% 44% at 30% 106%,#D6E7D2,#D6E7D200 70%),
-        #F3F1E8;
-}
-@media (prefers-color-scheme:dark){:root{
-  --background:#0F1512;--outline:#39433D;--outline-strong:#949F98;
-  --text-primary:#F1F3EE;--text-secondary:#B0BBB4;
-  --primary:#9CC4AE;--on-primary:#10201A;--primary-container:#22382E;--on-primary-container:#9CC4AE;
-  --on-accent-container:#F3D5C6;
-  --card-fill:#FFFFFF11;--simulated-fill:#FFFFFF08;--rim:#FFFFFF1A;
-  --shadow-card:0 0 #0000;--shadow-button:0 0 #0000;
-  /* the night sky */
-  --sky:radial-gradient(74% 42% at 100% 0%,#274034,#27403400 72%),
-        radial-gradient(90% 50% at 6% 104%,#40291F,#40291F00 72%),
-        radial-gradient(80% 44% at -4% 22%,#1C3327,#1C332700 70%),
-        #0F1512;
-}}
-*{box-sizing:border-box}
-html{background:var(--background);color:var(--text-primary);-webkit-text-size-adjust:100%;text-size-adjust:100%}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;font:500 17px/1.55 var(--text-font)}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--sky)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-[id]{scroll-margin-top:16px}
-h1,h2,h3{text-wrap:balance}
-p{margin:0;text-wrap:pretty}
-a{color:var(--on-primary-container);text-decoration-thickness:1px;text-underline-offset:.2em}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:6px}
-
-/* header */
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:28px 0 0}
-.logo{font:800 24px/1 var(--display);letter-spacing:-.02em;color:var(--text-primary)}
-.logo span{color:var(--on-primary-container)}
-.top ul{display:flex;flex-wrap:wrap;gap:0 22px;margin:0;padding:0;list-style:none}
-.top a{display:inline-block;padding:10px 0;font:700 15px/1.3 var(--display);text-decoration:none}
-.top a:hover{text-decoration:underline}
-
-/* hero: the text on the left, the dog on the right; one column on phones, the dog after the text */
-.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);column-gap:56px;align-items:start;padding:56px 0 88px}
-.hero>*{grid-column:1}
-.hero .art{grid-column:2;grid-row:1 / span 4;align-self:center}
-h1{font:800 clamp(40px,6.2vw,78px)/1.02 var(--display);letter-spacing:-.03em;margin:0}
-h1 .l2,.closing .l2{display:block;color:var(--on-primary-container)}
-.lead{font-size:clamp(18px,1.8vw,21px);line-height:1.55;color:var(--text-secondary);margin:24px 0 0;max-width:33em}
-.for{margin:18px 0 0;font-size:15px;line-height:1.5;color:var(--text-secondary);max-width:38em;text-wrap:balance}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:28px}
-/* the status is plain text with a dot, never a pill: it must not look like a second button */
-.status{display:inline-flex;align-items:center;gap:10px;font:700 15px/1.3 var(--display);color:var(--text-primary)}
-.status::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--primary)}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid transparent;border-radius:999px;background:var(--primary);color:var(--on-primary);font:700 17px/1.2 var(--display);text-decoration:none;box-shadow:var(--shadow-button)}
-.button:hover{text-decoration:underline;text-decoration-thickness:1px}
-.button svg{flex:none}
-.art{margin:0;display:flex;flex-direction:column;align-items:center;text-align:center}
-.motto{display:inline-block;max-width:100%;padding:10px clamp(12px,4vw,18px);border:1px solid transparent;border-radius:10px;background:var(--sun);color:var(--on-sun);font:800 clamp(16px,4.6vw,20px)/1.25 var(--display);transform:rotate(-3deg);box-shadow:var(--shadow-card)}
-.art img{display:block;width:min(100%,320px);height:auto;margin-top:20px}
-.art figcaption{margin-top:18px;max-width:19em;font:700 17px/1.4 var(--display);color:var(--text-primary)}
-
-/* sections */
-.section{padding:0 0 88px}
-h2{font:800 clamp(30px,4.2vw,46px)/1.1 var(--display);letter-spacing:-.025em;margin:0}
-.intro{margin-top:12px;max-width:40em;font-size:18px;color:var(--text-secondary)}
-.section>.intro+*,.section>h2+ol,.section>h2+ul,.section>h2+div{margin-top:28px}
-h3{font:800 21px/1.25 var(--display);letter-spacing:-.015em;margin:0}
-.card{background:var(--card-fill);border:1px solid var(--rim);border-radius:24px;box-shadow:var(--shadow-card)}
-.small{font-size:15px;line-height:1.5;color:var(--text-secondary)}
-ol.plain,ul.plain{list-style:none;margin:0;padding:0}
-
-/* how it works: four numbered glass cards */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;counter-reset:step}
-.steps li{padding:24px;counter-increment:step}
-.steps li::before{content:counter(step,decimal-leading-zero);display:inline-grid;place-items:center;min-width:40px;height:40px;padding:0 8px;border-radius:14px;background:var(--primary-container);color:var(--on-primary-container);font:700 16px/1 var(--num);font-variant-numeric:tabular-nums}
-.steps h3{margin:16px 0 8px}
-.steps p,.tiles p{font-size:16px;line-height:1.55;color:var(--text-secondary);max-width:38em}
-
-/* pretend and real: dashed and solid, as in the app */
-.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.pr>div{border-radius:24px;padding:24px}
-.pr h3{margin-bottom:8px}
-.pr p{font-size:16px;line-height:1.55;color:var(--text-secondary)}
-.pretend{background:var(--simulated-fill);border:2px dashed var(--outline-strong)}
-.pretend h3{color:var(--on-accent-container)}
-.real{background:var(--card-fill);border:2px solid var(--primary);box-shadow:var(--shadow-card)}
-.real h3{color:var(--on-primary-container)}
-.pr+.small{margin-top:16px}
-
-/* a day: a timeline in one glass card */
-ol.timeline{max-width:900px;padding:6px 28px}
-.timeline li{position:relative;display:grid;grid-template-columns:180px minmax(0,1fr);gap:4px 24px;padding:20px 0 20px 28px}
-.timeline li+li{border-top:1px solid var(--outline)}
-.timeline li::before{content:"";position:absolute;left:0;top:27px;width:12px;height:12px;border-radius:50%;background:var(--primary)}
-.timeline h3{font-size:18px;line-height:1.45;color:var(--on-primary-container)}
-.timeline p{font-size:16px;line-height:1.55;color:var(--text-secondary)}
-.timeline+.small{margin-top:16px;max-width:52em}
-
-/* what you get, and the extra cards */
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.tiles li{padding:24px}
-.tiles h3{margin-bottom:8px}
-.tiles p.small{margin-top:12px;font-size:15px;line-height:1.5}
-.decide{margin-top:16px;padding:28px;border-radius:24px;background:var(--primary-container)}
-.decide h3{color:var(--on-primary-container);margin-bottom:8px}
-.decide p{max-width:44em;color:var(--text-primary)}
-
-/* why, together */
-.why p{max-width:40em;font-size:18px;color:var(--text-secondary)}
-.why p+p{margin-top:14px}
-.why h2+p{margin-top:20px}
-@media (min-width:901px){.why{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);column-gap:56px;align-items:start}.why h2{grid-row:1 / span 2}.why p{grid-column:2}.why h2+p{margin-top:0}}
-.together{padding:clamp(24px,4vw,40px)}
-.together p{max-width:44em;color:var(--text-secondary)}
-.together h2+p{margin-top:16px}
-.together .small{margin-top:14px}
-
-/* questions */
-.faq{display:grid;gap:12px;max-width:900px}
-.faq details{padding:0}
-.faq summary{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font:700 18px/1.4 var(--display)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:10px;height:10px;margin:6px 4px 0 0;border-right:2.5px solid var(--on-primary-container);border-bottom:2.5px solid var(--on-primary-container);transform:rotate(45deg)}
-.faq details[open] summary::after{margin-top:10px;transform:rotate(-135deg)}
-.faq details p{padding:0 24px 22px;font-size:16px;line-height:1.6;color:var(--text-secondary);max-width:46em}
-
-/* closing band and footer */
-.closing{margin:0 0 72px;padding:clamp(28px,5vw,56px) clamp(20px,4vw,48px);border-radius:32px;background:var(--primary-container);text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
-.closing h2{max-width:16em}
-.closing p{color:var(--text-primary)}
-footer{border-top:1px solid var(--outline);padding:28px 0 40px;color:var(--text-secondary);font-size:15px;line-height:1.5}
-footer .fine{max-width:52em}
-footer ul{display:flex;flex-wrap:wrap;gap:6px 0;margin:16px 0 0;padding:0;list-style:none}
-footer li:not(:last-child)::after{content:"·";margin:0 10px}
-
-@media (max-width:900px){
-  .hero{grid-template-columns:minmax(0,1fr);padding:36px 0 64px}
-  .hero .art{grid-column:1;grid-row:auto;margin-top:44px}
-  .art img{width:min(100%,240px)}
-}
-@media (max-width:700px){
-  .top{padding-top:20px}
-  .section{padding-bottom:64px}
-  .pr{grid-template-columns:minmax(0,1fr)}
-  .steps li,.tiles li,.pr>div{padding:20px}
-  ol.timeline{padding:4px 20px}
-  .timeline li{grid-template-columns:minmax(0,1fr);padding:18px 0 18px 26px}
-  .timeline li::before{top:25px}
-  .faq summary{padding:18px 20px;font-size:17px}
-  .faq details p{padding:0 20px 20px}
-  .decide{padding:22px}
-  .closing{margin-bottom:56px}
-}
-@media (max-width:360px){.top ul{gap:0 14px}.top a{font-size:14px}}
-@media (forced-colors:active){body::before{display:none}.pretend{border-style:dashed}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;font:500 18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#F3F1E8;color:#1F2A24}
+p{margin:0 0 20px;font-weight:800;font-size:28px;line-height:1;letter-spacing:-.02em;text-align:center}
+p span{color:#2F5846}
+ul{margin:0;padding:0;list-style:none;text-align:center}
+li{margin:12px 0}
+a{color:#2F5846;font-weight:700}
+@media (prefers-color-scheme:dark){body{background:#0F1512;color:#F1F3EE}a,p span{color:#9CC4AE}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <span class="logo">Pre<span>leap</span></span>
-    <nav>
-      <ul>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#report">What you get</a></li>
-        <li><a href="#faq">Questions</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <section class="hero">
-      <h1><span class="l1">Want a dog?</span> <span class="l2">Try life with a pretend one first.</span></h1>
-      <p class="lead">Preleap is an app that gives you a pretend dog for 7, 14 or 30 days, on your real schedule. At the end, you see how ready you are, what a dog would cost you, and a plan for your first steps.</p>
-      <p class="for">For anyone thinking about a dog, and for parents whose child keeps asking for one.</p>
-      <div class="cta">
-        <p class="status">Coming soon to iPhone and Android</p>
-        <a class="button" href="#how">See how it works<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v15m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-      <figure class="art">
-        <p class="motto">Pretend, but for real</p>
-        <img src="img/dog.webp" width="600" height="600" alt="A pretend dog, drawn by the app" decoding="async">
-        <figcaption>The dog is pretend. Your time and your steps are real.</figcaption>
-      </figure>
-    </section>
-
-    <section class="section" id="how">
-      <h2>How it works</h2>
-      <p class="intro">Four steps. The third one runs on your real days.</p>
-      <ol class="plain steps">
-        <li class="card"><h3>Answer 10 short questions</h3><p>One per screen, about your life and the dog you want: your city, your home, your daily rhythm, your budget and more. Each one already has an answer picked, so you can go fast. You also choose how long the trial lasts and how strict it is, which sets how many incidents come up.</p></li>
-        <li class="card"><h3>Meet your dog and see the starter receipt</h3><p>The app draws your dog to match its breed, size and coat, and you give it a name. Then a starter receipt shows what getting started costs in your city, in ranges, and a monthly forecast next to your budget. You can edit any line. You pay it with pretend money, and nothing is charged.</p></li>
-        <li class="card"><h3>Live the trial days</h3><p>Walks, feedings, cleanup, training and vet visits come at real times, with reminders. You mark each one done, or not done with a reason. Incidents happen, like a chewed charger or a barking complaint from the neighbors, and you choose what to do. Good moments happen too, like the dog greeting you at the door. The dog's mood, health and training react, and the app's wallet counts the costs at your city's prices.</p></li>
-        <li class="card"><h3>Get an honest final report</h3><p>How ready you are, what a dog would cost per month and over its whole life, what already works, what to work on, and a plan for your first steps.</p></li>
-      </ol>
-    </section>
-
-    <section class="section">
-      <h2>What's pretend, and what's real</h2>
-      <p class="intro">There's no dog. But when a walk is due, you really get up and go. That's the whole idea.</p>
-      <div class="pr">
-        <div class="pretend"><h3>Pretend</h3><p>The dog and its moods. Incidents and good moments. The starter receipt and every cost the trial counts.</p></div>
-        <div class="real"><h3>Real</h3><p>Your minutes and your steps. How tired you are at the end of the day. Who in the family really did each duty. Money you choose to set aside for real.</p></div>
-      </div>
-      <p class="small">The app draws it the same way: a dashed outline for pretend, a solid one for real.</p>
-    </section>
-
-    <section class="section">
-      <h2>A day with your pretend dog</h2>
-      <p class="intro">For example, day 5 of 14.</p>
-      <ol class="plain card timeline">
-        <li><h3>Morning</h3><p>A walk, timed around when you usually wake up. The timer keeps running even if you close the app, and your phone's step counter can confirm the walk. The steps never leave your phone.</p></li>
-        <li><h3>Daytime</h3><p>Feedings and training at their times. Reminders can be soft, strict or funny, and you can set quiet hours.</p></li>
-        <li><h3>Any time</h3><p>An incident: the charger got chewed. You pick one of two or three options, each with its cost in time and money, and see why it happened. A walk skipped today makes chewed shoes more likely tomorrow.</p></li>
-        <li><h3>Evening</h3><p>Your day in three numbers: your time, expenses and missed duties. You see the best moment and a look at tomorrow, and you rate how tired you are, from 1 to 5. After a hard day, the app offers to soften the rules.</p></li>
-        <li><h3>Night, with a puppy</h3><p>A puppy may wake you up. You can choose not to be woken, except when it's sick.</p></li>
-      </ol>
-      <p class="small">Some days have a theme. On the 14-day trial: a vet visit, a nine-hour workday, bad weather, the neighbors, an illness, and planning a 10-day trip.</p>
-    </section>
-
-    <section class="section" id="report">
-      <h2>What you get at the end</h2>
-      <p class="intro">A report built from your own days, not from a quiz.</p>
-      <ul class="plain tiles">
-        <li class="card"><h3>Readiness</h3><p>A percentage and one of four stages on a path: Ready, Almost ready, On the way, Just starting. It shows where you are, not a pass or fail.</p></li>
-        <li class="card"><h3>The cost</h3><p>Per month, for the first year and over the dog's whole life, plus the one-off start costs, next to your budget. And how many hours a week the care takes.</p></li>
-        <li class="card"><h3>Strengths first</h3><p>What already works comes first. Each thing to work on comes with examples from your own days and one next step.</p></li>
-        <li class="card"><h3>A plan for your first steps</h3><p>Before the dog arrives, week 1, week 2, weeks 3–4.</p></li>
-        <li class="card"><h3>Who did what</h3><p>If you tried it together, you see who really did each duty, compared with the plan.</p></li>
-        <li class="card"><h3>Best moments</h3><p>Your best moments, and a card to share, with no people's names and no city on it.</p></li>
-      </ul>
-      <div class="decide">
-        <h3>Then you decide</h3>
-        <p>Go ahead with your plan, say "not now", or try again with other settings. Each is a good outcome, because you decided with your eyes open.</p>
-      </div>
-    </section>
-
-    <section class="section why">
-      <h2>Why try it first</h2>
-      <p>A dog brings a lot of joy, and it needs you every day, for years. Saying yes is easy in theory. It's harder to know how a walk feels on a rainy morning, after a long workday, or after a puppy woke you up at night. Preleap lets you find out on your own days.</p>
-      <p>It isn't here to talk you out of it. It helps you get ready. Good moments count as much as hard ones, and every hard spot comes with a next step.</p>
-    </section>
-
-    <section class="section">
-      <div class="card together">
-        <h2>Your child keeps asking for a dog? Try it together.</h2>
-        <p>Take the trial solo, as a couple, as a family of up to five, or as a parent and child, on one shared phone. Duties are split by person, and the report shows who really did what. Together mode costs nothing extra.</p>
-        <p class="small">A child is just a first name, with no account. Purchases and settings stay behind a parent check, and a child's marks can wait for a parent to confirm. Halfway through, a child's interest often drops. The trial can bring that up too, along with what usually helps.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <ul class="plain tiles">
-        <li class="card"><h3>Free to start</h3><p>No sign-up. The questionnaire, meeting your dog and the starter receipt are free. The full trial will be a one-time purchase in the app: no subscription, no automatic charges. The price isn't set yet. If you don't buy, nothing is lost. The trial waits.</p></li>
-        <li class="card"><h3>Your answers stay on your phone</h3><p>No account, no sign-in. Your answers, names and trial log are stored only on your phone. We don't receive your data. No ads, no analytics, and notifications are trial reminders only.</p><p class="small">The app needs the internet once, to download the scenario and your city's prices. After that it can work without a connection. These downloads carry no personal data, but like any website, the server sees your IP address.</p></li>
-        <li class="card"><h3>First up: a dog</h3><p>A cat, a car, moving to another city and starting your own business are already listed in the app, marked coming soon.</p></li>
-      </ul>
-    </section>
-
-    <section class="section" id="faq">
-      <h2>Questions</h2>
-      <div class="faq">
-        <details class="card"><summary>Is there a real dog?</summary><p>No. The app draws your dog to match the breed and size you picked, and you give it a name. It has moods, says a few words now and then, and never guilt-trips you. What you do for it is real: your time, the walks, and any money you choose to set aside.</p></details>
-        <details class="card"><summary>Will it try to talk me out of getting a dog?</summary><p>No. Preleap helps you get ready. Good days count as much as hard ones. The report shows where you are on the path, what already works and what to work on, with a plan. If you decide "not now", that's your call.</p></details>
-        <details class="card"><summary>Are the dog's costs real money?</summary><p>No. The dog's costs are pretend, counted at your city's prices. If you want to test yourself, you can set the day's amount aside for real and mark it in the app. The app itself is free to start, and the full trial will be a one-time purchase.</p></details>
-        <details class="card"><summary>What if I miss a walk or have a hard day?</summary><p>Mark it as not done and pick what got in the way. The reason isn't judged. It goes into the report, so you can see what to work on. You can allow up to two forgiven skips a week, and a short walk still counts. Away for a couple of days? The trial pauses instead of piling up misses. You can also stop early, and the report is built from the days you lived.</p></details>
-        <details class="card"><summary>Where do the prices and the daily routine come from?</summary><p>They're a typical example, not a specialist's prescription. Prices come from a reference for your city, shown as ranges, and you can correct any amount. They are not an offer. If a health problem comes up in the trial, the app is clear: with a real dog, you call the vet right away.</p></details>
-      </div>
-    </section>
-
-    <section class="closing">
-      <h2><span class="l1">Want a dog?</span> <span class="l2">Try life with a pretend one first.</span></h2>
-      <p class="status">Coming soon to iPhone and Android</p>
-      <p>Questions or ideas? Write to <a href="mailto:support@preleap.app">support@preleap.app</a></p>
-    </section>
-  </main>
-  <footer>
-    <p class="fine">Preleap helps you prepare for a decision. Its routine, prices and events are a typical example. They don't replace a specialist's advice, and the prices are not an offer.</p>
-    <ul>
-      <li>© 2026 Preleap</li>
-      <li>Try before you leap</li>
-      <li><a href="mailto:support@preleap.app">support@preleap.app</a></li>
-    </ul>
-  </footer>
-</div>
+<noscript>
+<p>Pre<span>leap</span></p>
+<ul>
+<li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/en/" hreflang="en" lang="en">English</a></li>
+</ul>
+</noscript>
 </body>
 </html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preleap: Хотите собаку? Сначала поживите с ней понарошку</title>
+<meta name="description" content="Собака понарошку на 7, 14 или 30 дней по вашему настоящему распорядку. Потом — отчёт о готовности, стоимость собаки и план. Скоро на iPhone и Android.">
+<link rel="canonical" href="https://preleap.app/ru/">
+<link rel="alternate" hreflang="ru" href="https://preleap.app/ru/">
+<link rel="alternate" hreflang="en" href="https://preleap.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://preleap.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Preleap">
+<meta property="og:url" content="https://preleap.app/ru/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Хотите собаку? Сначала поживите с ней понарошку">
+<meta property="og:description" content="Прогулки по часам, расходы по ценам вашего города, происшествия и хорошие события. Потом честный отчёт и план. Скоро на iPhone и Android.">
+<meta property="og:image" content="https://preleap.app/img/og-ru.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Собака понарошку, нарисованная приложением, и надпись „Хотите собаку? Сначала поживите с ней понарошку.“">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1512" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='171 171 682 682'%3E%3Crect x='171' y='171' width='682' height='682' rx='150' fill='%233F6B55'/%3E%3Cpath fill='%232F5846' d='M327.4 348.5A84.5 84.5 0 0 1 405.7 258.3L519.2 250.4A193.1 193.1 0 0 1 725.3 429.5A193.1 193.1 0 0 1 546.2 635.6L544.5 635.7A13.8 13.8 0 0 0 531.7 650.4L534.9 696.9L450.1 794.4L443.3 794.9A84.5 84.5 0 0 1 353.1 716.5Z'/%3E%3Cpath fill='%23FAF9F5' fill-rule='evenodd' d='M315.4 330.5A84.5 84.5 0 0 1 393.7 240.3L507.2 232.4A193.1 193.1 0 0 1 713.3 411.5A193.1 193.1 0 0 1 534.2 617.6L532.5 617.7A13.8 13.8 0 0 0 519.7 632.4L522.9 678.9L438.1 776.4L431.3 776.9A84.5 84.5 0 0 1 341.1 698.5ZM501 365.9L516.5 364.8A60.3 60.3 0 0 1 580.9 420.8A60.3 60.3 0 0 1 524.9 485.2L509.4 486.3Z'/%3E%3Cpath fill='%23F2DFA0' fill-rule='evenodd' d='M342.9 328.5A56.9 56.9 0 0 1 395.7 267.8L509.2 259.9A165.5 165.5 0 0 1 685.8 413.4A165.5 165.5 0 0 1 532.3 590.1L503 592.1A13.8 13.8 0 0 0 490.2 606.8L497.3 708.3L463.7 747L429.3 749.4A56.9 56.9 0 0 1 368.6 696.6ZM471.6 340.3L514.6 337.3A87.9 87.9 0 0 1 608.4 418.8A87.9 87.9 0 0 1 526.9 512.7L483.9 515.7Z'/%3E%3Cpath fill='%232F5846' d='M522.9 678.9L438.1 776.4L425.5 701A20.7 20.7 0 0 1 446.5 676.9Z'/%3E%3Cpath fill='%23FAF9F5' d='M522.9 678.9L438.1 776.4L433.2 705.9A20.7 20.7 0 0 1 452.4 683.8Z'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/WixMadeforDisplay.woff" as="font" type="font/woff" crossorigin>
+<style>
+/* Style 3b «Стекло»: colours from lib/design/tokens/light_palette.dart and dark_palette.dart of the app. */
+@font-face{font-family:"Wix Madefor Display";src:url(/fonts/WixMadeforDisplay.woff) format("woff");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Wix Madefor Text";src:url(/fonts/WixMadeforText.woff) format("woff");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Golos Text";src:url(/fonts/GolosText.woff) format("woff");font-weight:400 900;font-style:normal;font-display:swap}
+:root{
+  color-scheme:light dark;
+  --display:"Wix Madefor Display","Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --text-font:"Wix Madefor Text","Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --num:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --background:#F3F1E8;--outline:#DAD8CB;--outline-strong:#68726A;
+  --text-primary:#1F2A24;--text-secondary:#4F5A53;
+  --primary:#3F6B55;--on-primary:#FFFFFF;--primary-container:#D7E8DC;--on-primary-container:#2F5846;
+  --on-accent-container:#6B2F17;
+  --sun:#F2DFA0;--on-sun:#1F2A24;
+  --card-fill:#FFFFFF99;--simulated-fill:#FFFFFF57;--rim:#FFFFFFCC;
+  --shadow-card:0 10px 24px rgba(31,42,36,.07);
+  --shadow-button:0 12px 26px rgba(63,107,85,.32);
+  /* the day sky: three soft elliptical fades over the base, top layer first */
+  --sky:radial-gradient(80% 46% at 6% 2%,#CDE3D0,#CDE3D000 72%),
+        radial-gradient(70% 40% at 106% 30%,#F7EBBD,#F7EBBD00 70%),
+        radial-gradient(90% 44% at 30% 106%,#D6E7D2,#D6E7D200 70%),
+        #F3F1E8;
+}
+@media (prefers-color-scheme:dark){:root{
+  --background:#0F1512;--outline:#39433D;--outline-strong:#949F98;
+  --text-primary:#F1F3EE;--text-secondary:#B0BBB4;
+  --primary:#9CC4AE;--on-primary:#10201A;--primary-container:#22382E;--on-primary-container:#9CC4AE;
+  --on-accent-container:#F3D5C6;
+  --card-fill:#FFFFFF11;--simulated-fill:#FFFFFF08;--rim:#FFFFFF1A;
+  --shadow-card:0 0 #0000;--shadow-button:0 0 #0000;
+  /* the night sky */
+  --sky:radial-gradient(74% 42% at 100% 0%,#274034,#27403400 72%),
+        radial-gradient(90% 50% at 6% 104%,#40291F,#40291F00 72%),
+        radial-gradient(80% 44% at -4% 22%,#1C3327,#1C332700 70%),
+        #0F1512;
+}}
+*{box-sizing:border-box}
+html{background:var(--background);color:var(--text-primary);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;font:500 17px/1.55 var(--text-font)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--sky)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+[id]{scroll-margin-top:16px}
+h1,h2,h3{text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:var(--on-primary-container);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:6px}
+
+/* header: the wordmark, the menu of the landing page, the language switch */
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:28px 0 0}
+.top .logo{margin-right:auto;padding:0;font:800 24px/1 var(--display);letter-spacing:-.02em;color:var(--text-primary);text-decoration:none}
+.logo span{color:var(--on-primary-container)}
+.top ul{display:flex;flex-wrap:wrap;gap:0 22px;margin:0;padding:0;list-style:none}
+.top a{display:inline-block;padding:10px 0;font:700 15px/1.3 var(--display);text-decoration:none}
+.top a:hover{text-decoration:underline}
+/* the other language: a pill with a 3:1 border, so it never reads as one more menu item */
+.top .lang a{padding:7px 14px;border:1px solid var(--outline-strong);border-radius:999px}
+
+/* footer */
+footer{border-top:1px solid var(--outline);padding:28px 0 40px;color:var(--text-secondary);font-size:15px;line-height:1.5}
+footer .fine{max-width:52em}
+footer ul{display:flex;flex-wrap:wrap;gap:6px 0;margin:16px 0 0;padding:0;list-style:none}
+footer ul:first-child{margin-top:0}
+footer li:not(:last-child)::after{content:"·";margin:0 10px}
+
+/* on phones the switch stays next to the wordmark and the menu takes the next row */
+@media (max-width:700px){.top{padding-top:20px}.top .lang{order:1}.top .menu{order:2;flex-basis:100%}}
+@media (max-width:360px){.top ul{gap:0 14px}.top a{font-size:14px}}
+@media (forced-colors:active){body::before{display:none}}
+/* hero: the text on the left, the dog on the right; one column on phones, the dog after the text */
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);column-gap:56px;align-items:start;padding:56px 0 88px}
+.hero>*{grid-column:1}
+.hero .art{grid-column:2;grid-row:1 / span 4;align-self:center}
+h1{font:800 clamp(40px,6.2vw,78px)/1.02 var(--display);letter-spacing:-.03em;margin:0}
+/* Russian runs longer: a step smaller, so «Хотите собаку?» keeps one line beside the dog */
+h1:lang(ru){font-size:clamp(40px,5.6vw,70px)}
+h1 .l2,.closing .l2{display:block;color:var(--on-primary-container)}
+.lead{font-size:clamp(18px,1.8vw,21px);line-height:1.55;color:var(--text-secondary);margin:24px 0 0;max-width:33em}
+.for{margin:18px 0 0;font-size:15px;line-height:1.5;color:var(--text-secondary);max-width:38em;text-wrap:balance}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:28px}
+/* the status is plain text with a dot, never a pill: it must not look like a second button */
+.status{display:inline-flex;align-items:center;gap:10px;font:700 15px/1.3 var(--display);color:var(--text-primary)}
+.status::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--primary)}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid transparent;border-radius:999px;background:var(--primary);color:var(--on-primary);font:700 17px/1.2 var(--display);text-decoration:none;box-shadow:var(--shadow-button)}
+.button:hover{text-decoration:underline;text-decoration-thickness:1px}
+.button svg{flex:none}
+.art{margin:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.motto{display:inline-block;max-width:100%;padding:10px clamp(12px,4vw,18px);border:1px solid transparent;border-radius:10px;background:var(--sun);color:var(--on-sun);font:800 clamp(16px,4.6vw,20px)/1.25 var(--display);transform:rotate(-3deg);box-shadow:var(--shadow-card)}
+.art img{display:block;width:min(100%,320px);height:auto;margin-top:20px}
+.art figcaption{margin-top:18px;max-width:19em;font:700 17px/1.4 var(--display);color:var(--text-primary)}
+
+/* sections */
+.section{padding:0 0 88px}
+h2{font:800 clamp(30px,4.2vw,46px)/1.1 var(--display);letter-spacing:-.025em;margin:0}
+.intro{margin-top:12px;max-width:40em;font-size:18px;color:var(--text-secondary)}
+.section>.intro+*,.section>h2+ol,.section>h2+ul,.section>h2+div{margin-top:28px}
+h3{font:800 21px/1.25 var(--display);letter-spacing:-.015em;margin:0}
+.card{background:var(--card-fill);border:1px solid var(--rim);border-radius:24px;box-shadow:var(--shadow-card)}
+.small{font-size:15px;line-height:1.5;color:var(--text-secondary)}
+ol.plain,ul.plain{list-style:none;margin:0;padding:0}
+
+/* how it works: four numbered glass cards */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;counter-reset:step}
+.steps li{padding:24px;counter-increment:step}
+.steps li::before{content:counter(step,decimal-leading-zero);display:inline-grid;place-items:center;min-width:40px;height:40px;padding:0 8px;border-radius:14px;background:var(--primary-container);color:var(--on-primary-container);font:700 16px/1 var(--num);font-variant-numeric:tabular-nums}
+.steps h3{margin:16px 0 8px}
+.steps p,.tiles p{font-size:16px;line-height:1.55;color:var(--text-secondary);max-width:38em}
+
+/* pretend and real: dashed and solid, as in the app */
+.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pr>div{border-radius:24px;padding:24px}
+.pr h3{margin-bottom:8px}
+.pr p{font-size:16px;line-height:1.55;color:var(--text-secondary)}
+.pretend{background:var(--simulated-fill);border:2px dashed var(--outline-strong)}
+.pretend h3{color:var(--on-accent-container)}
+.real{background:var(--card-fill);border:2px solid var(--primary);box-shadow:var(--shadow-card)}
+.real h3{color:var(--on-primary-container)}
+.pr+.small{margin-top:16px}
+
+/* a day: a timeline in one glass card */
+ol.timeline{max-width:900px;padding:6px 28px}
+.timeline li{position:relative;display:grid;grid-template-columns:180px minmax(0,1fr);gap:4px 24px;padding:20px 0 20px 28px}
+.timeline li+li{border-top:1px solid var(--outline)}
+.timeline li::before{content:"";position:absolute;left:0;top:27px;width:12px;height:12px;border-radius:50%;background:var(--primary)}
+.timeline h3{font-size:18px;line-height:1.45;color:var(--on-primary-container)}
+.timeline p{font-size:16px;line-height:1.55;color:var(--text-secondary)}
+.timeline+.small{margin-top:16px;max-width:52em}
+
+/* what you get, and the extra cards */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.tiles li{padding:24px}
+.tiles h3{margin-bottom:8px}
+.tiles p.small{margin-top:12px;font-size:15px;line-height:1.5}
+.decide{margin-top:16px;padding:28px;border-radius:24px;background:var(--primary-container)}
+.decide h3{color:var(--on-primary-container);margin-bottom:8px}
+.decide p{max-width:44em;color:var(--text-primary)}
+
+/* why, together */
+.why p{max-width:40em;font-size:18px;color:var(--text-secondary)}
+.why p+p{margin-top:14px}
+.why h2+p{margin-top:20px}
+@media (min-width:901px){.why{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);column-gap:56px;align-items:start}.why h2{grid-row:1 / span 2}.why p{grid-column:2}.why h2+p{margin-top:0}}
+.together{padding:clamp(24px,4vw,40px)}
+.together p{max-width:44em;color:var(--text-secondary)}
+.together h2+p{margin-top:16px}
+.together .small{margin-top:14px}
+
+/* questions */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq details{padding:0}
+.faq summary{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font:700 18px/1.4 var(--display)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;margin:6px 4px 0 0;border-right:2.5px solid var(--on-primary-container);border-bottom:2.5px solid var(--on-primary-container);transform:rotate(45deg)}
+.faq details[open] summary::after{margin-top:10px;transform:rotate(-135deg)}
+.faq details p{padding:0 24px 22px;font-size:16px;line-height:1.6;color:var(--text-secondary);max-width:46em}
+
+/* closing band */
+.closing{margin:0 0 72px;padding:clamp(28px,5vw,56px) clamp(20px,4vw,48px);border-radius:32px;background:var(--primary-container);text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+.closing h2{max-width:16em}
+.closing p{color:var(--text-primary)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr);padding:36px 0 64px}
+  .hero .art{grid-column:1;grid-row:auto;margin-top:44px}
+  .art img{width:min(100%,240px)}
+}
+@media (max-width:700px){
+  .section{padding-bottom:64px}
+  .pr{grid-template-columns:minmax(0,1fr)}
+  .steps li,.tiles li,.pr>div{padding:20px}
+  ol.timeline{padding:4px 20px}
+  .timeline li{grid-template-columns:minmax(0,1fr);padding:18px 0 18px 26px}
+  .timeline li::before{top:25px}
+  .faq summary{padding:18px 20px;font-size:17px}
+  .faq details p{padding:0 20px 20px}
+  .decide{padding:22px}
+  .closing{margin-bottom:56px}
+}
+@media (forced-colors:active){.pretend{border-style:dashed}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="logo">Pre<span>leap</span></span>
+    <nav class="menu">
+      <ul>
+        <li><a href="#how">Как это работает</a></li>
+        <li><a href="#report">Что в итоге</a></li>
+        <li><a href="#faq">Вопросы</a></li>
+      </ul>
+    </nav>
+    <nav class="lang" aria-label="Язык"><ul><li><a href="/en/" hreflang="en" lang="en">English</a></li></ul></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1><span class="l1">Хотите собаку?</span> <span class="l2">Сначала поживите с ней понарошку.</span></h1>
+      <p class="lead">Preleap — приложение, которое даёт вам собаку понарошку на 7, 14 или 30 дней, по вашему настоящему распорядку. В конце вы видите, насколько готовы, во сколько вам обойдётся собака, и получаете план первых шагов.</p>
+      <p class="for">Для всех, кто думает о собаке, и для родителей, чей ребёнок всё просит собаку.</p>
+      <div class="cta">
+        <p class="status">Скоро на iPhone и Android</p>
+        <a class="button" href="#how">Как это работает<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v15m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <figure class="art">
+        <p class="motto">Понарошку, но по-честному</p>
+        <img src="/img/dog.webp" width="600" height="600" alt="Собака понарошку, нарисованная приложением" decoding="async">
+        <figcaption>Собака — понарошку. Ваше время и ваши шаги — настоящие.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="how">
+      <h2>Как это работает</h2>
+      <p class="intro">Четыре шага. Третий проходит в вашей настоящей жизни.</p>
+      <ol class="plain steps">
+        <li class="card"><h3>Ответьте на 10 коротких вопросов</h3><p>По одному на экран, про вашу жизнь и собаку, которую вы хотите: город, жильё, распорядок дня, бюджет и другое. В каждом вопросе ответ уже выбран, так что всё проходится быстро. Ещё вы выбираете, сколько длится испытание и насколько оно строгое: от строгости зависит, сколько будет происшествий.</p></li>
+        <li class="card"><h3>Познакомьтесь с собакой и посмотрите стартовый чек</h3><p>Приложение рисует собаку по породе, размеру и шерсти, а вы даёте ей имя. Затем стартовый чек показывает диапазоны цен на старт в вашем городе и прогноз на месяц рядом с вашим бюджетом. Любую строку можно поправить. Вы оплачиваете чек понарошку, деньги не списываются.</p></li>
+        <li class="card"><h3>Проживите дни испытания</h3><p>Прогулки, кормления, уборка, дрессировка и визиты к ветеринару приходят по часам, с напоминаниями. Каждое дело вы отмечаете: сделано или не получилось, с причиной. Случаются происшествия, например погрызенная зарядка или жалоба соседей на лай, и вы выбираете, что делать. Бывают и хорошие события, например собака встречает вас у двери. От этого меняются настроение, здоровье и воспитанность собаки, а кошелёк в приложении считает расходы по ценам вашего города.</p></li>
+        <li class="card"><h3>Получите честный итоговый отчёт</h3><p>Насколько вы готовы, во сколько обойдётся собака в месяц и за всю её жизнь, что уже получается, над чем поработать, и план первых шагов.</p></li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>Что понарошку, а что по-настоящему</h2>
+      <p class="intro">Собаки нет. Но когда пора на прогулку, вы по-настоящему встаёте и идёте. В этом вся идея.</p>
+      <div class="pr">
+        <div class="pretend"><h3>Понарошку</h3><p>Собака и её настроение. Происшествия и хорошие события. Стартовый чек и все расходы, которые считает испытание.</p></div>
+        <div class="real"><h3>По-настоящему</h3><p>Ваши минуты и ваши шаги. Насколько вы устали к концу дня. Кто в семье на самом деле делал каждое дело. Деньги, которые вы решите отложить по-настоящему.</p></div>
+      </div>
+      <p class="small">В приложении это нарисовано так же: пунктир — понарошку, сплошная линия — по-настоящему.</p>
+    </section>
+
+    <section class="section">
+      <h2>День с собакой понарошку</h2>
+      <p class="intro">Например, день 5 из 14.</p>
+      <ol class="plain card timeline">
+        <li><h3>Утро</h3><p>Прогулка, по времени привязанная к тому, когда вы обычно встаёте. Таймер идёт, даже если закрыть приложение, а шагомер телефона может подтвердить прогулку. Шаги не покидают телефон.</p></li>
+        <li><h3>День</h3><p>Кормления и дрессировка в своё время. Напоминания бывают мягкими, строгими или с юмором, и можно задать тихие часы.</p></li>
+        <li><h3>В любой момент</h3><p>Происшествие: погрызли зарядку. Вы выбираете один из двух-трёх вариантов, у каждого своя цена во времени и деньгах, и видите, почему это случилось. Пропущенная сегодня прогулка повышает шанс, что завтра погрызут ботинки.</p></li>
+        <li><h3>Вечер</h3><p>День в трёх числах: ваше время, расходы и пропущенные дела. Вы видите лучший момент дня и что ждёт завтра, и оцениваете свою усталость от 1 до 5. После тяжёлого дня приложение предлагает смягчить правила.</p></li>
+        <li><h3>Ночь, если у вас щенок</h3><p>Щенок может разбудить вас ночью. Ночные подъёмы можно отключить, кроме случаев болезни.</p></li>
+      </ol>
+      <p class="small">У некоторых дней своя тема. В 14-дневном испытании: визит к ветеринару, девятичасовой рабочий день, плохая погода, соседи, болезнь и планирование поездки на 10 дней.</p>
+    </section>
+
+    <section class="section" id="report">
+      <h2>Что вы получаете в конце</h2>
+      <p class="intro">Отчёт по вашим собственным дням, а не по тесту.</p>
+      <ul class="plain tiles">
+        <li class="card"><h3>Готовность</h3><p>Процент и одна из четырёх ступеней пути: «Готовы», «Почти готовы», «На пути», «Начало пути». Она показывает, где вы сейчас, а не «зачёт / незачёт».</p></li>
+        <li class="card"><h3>Стоимость</h3><p>В месяц, за первый год и за всю жизнь собаки, плюс разовые расходы на старт — рядом с вашим бюджетом. И сколько часов в неделю занимает уход.</p></li>
+        <li class="card"><h3>Сначала сильные стороны</h3><p>Сначала то, что уже получается. К каждому пункту «над чем поработать» — примеры из ваших же дней и один следующий шаг.</p></li>
+        <li class="card"><h3>План первых шагов</h3><p>До появления собаки, первая неделя, вторая неделя, третья–четвёртая недели.</p></li>
+        <li class="card"><h3>Кто что делал</h3><p>Если проходили вместе, видно, кто на самом деле делал каждое дело, в сравнении с планом.</p></li>
+        <li class="card"><h3>Лучшие моменты</h3><p>Ваши лучшие моменты и карточка, которой можно поделиться: на ней нет имён участников и города.</p></li>
+      </ul>
+      <div class="decide">
+        <h3>Дальше решаете вы</h3>
+        <p>Решиться и идти по плану, сказать «пока нет» или пройти ещё раз с другими настройками. Любой вариант — хороший итог, потому что вы решили не вслепую.</p>
+      </div>
+    </section>
+
+    <section class="section why">
+      <h2>Зачем пробовать заранее</h2>
+      <p>Собака приносит много радости, и она нуждается в вас каждый день, годами. Сказать «да» в теории легко. Сложнее понять, каково идти гулять дождливым утром, после долгого рабочего дня или после того, как щенок разбудил вас ночью. Preleap даёт узнать это на собственном опыте.</p>
+      <p>Он не отговаривает. Он помогает подготовиться. Хорошие события весят столько же, сколько трудные, и для каждой трудности есть следующий шаг.</p>
+    </section>
+
+    <section class="section">
+      <div class="card together">
+        <h2>Ребёнок просит собаку? Попробуйте вместе.</h2>
+        <p>Проходите испытание в одиночку, парой, семьёй до пяти человек или вдвоём — родитель и ребёнок, на одном общем телефоне. Дела расписаны по людям, а отчёт показывает, кто на самом деле что делал. За совместный режим не нужно доплачивать.</p>
+        <p class="small">Ребёнок — это только имя, без аккаунта. Покупки и настройки закрыты проверкой для взрослых, а отметки ребёнка могут ждать подтверждения взрослого. В середине испытания интерес у ребёнка часто падает. Испытание может показать и это — вместе с тем, что обычно помогает.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <ul class="plain tiles">
+        <li class="card"><h3>Начать бесплатно</h3><p>Без регистрации. Анкета, знакомство с собакой и стартовый чек — бесплатно. Полное испытание будет разовой покупкой в приложении: без подписки и автосписаний. Цена пока не определена. Если не покупать, ничего не пропадёт. Испытание ждёт.</p></li>
+        <li class="card"><h3>Ваши ответы остаются на телефоне</h3><p>Без аккаунта и входа. Ответы, имена и журнал испытания хранятся только на вашем телефоне. Мы не получаем ваши данные. Без рекламы и без аналитики, а уведомления — только напоминания испытания.</p><p class="small">Интернет нужен один раз — скачать сценарий и цены вашего города. Дальше приложение может работать без сети. В этих загрузках нет личных данных, но, как и у любого сайта, сервер видит ваш IP-адрес.</p></li>
+        <li class="card"><h3>Начинаем с собаки</h3><p>Кошка, машина, переезд в другой город и своё дело уже есть в списке приложения с пометкой «Скоро».</p></li>
+      </ul>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>Вопросы</h2>
+      <div class="faq">
+        <details class="card"><summary>Собака настоящая?</summary><p>Нет. Приложение рисует собаку под выбранные породу и размер, а вы даёте ей имя. У неё есть настроение, она иногда говорит пару слов и никогда не давит на чувство вины. А всё, что вы для неё делаете, настоящее: ваше время, прогулки и деньги, которые вы решите отложить.</p></details>
+        <details class="card"><summary>Меня будут отговаривать заводить собаку?</summary><p>Нет. Preleap помогает подготовиться. Хорошие дни весят столько же, сколько трудные. Отчёт показывает, где вы на пути, что уже получается и над чем поработать, и даёт план. Если вы решите «пока нет», это ваше решение.</p></details>
+        <details class="card"><summary>Расходы на собаку — настоящие деньги?</summary><p>Нет. Расходы на собаку — понарошку, по ценам вашего города. Если хотите проверить себя, можно по-настоящему отложить сумму дня и отметить это в приложении. Начать в приложении можно бесплатно, а полное испытание будет разовой покупкой.</p></details>
+        <details class="card"><summary>А если я пропущу прогулку или день будет тяжёлым?</summary><p>Отметьте дело как несделанное и выберите, что помешало. Причину никто не оценивает. Она попадает в отчёт, чтобы было видно, над чем поработать. Можно разрешить до двух прощённых пропусков в неделю, и короткая прогулка тоже засчитывается. Уехали на пару дней? Испытание встаёт на паузу, а не копит пропуски. Можно и завершить досрочно: отчёт соберётся из прожитых дней.</p></details>
+        <details class="card"><summary>Откуда цены и распорядок дня?</summary><p>Это типичный пример, а не назначение специалиста. Цены берутся из справочника для вашего города, показаны диапазонами, и любую сумму можно поправить. Это не предложение. Если в испытании случается что-то со здоровьем, приложение говорит прямо: с настоящей собакой сразу звонят ветеринару.</p></details>
+      </div>
+    </section>
+
+    <section class="closing">
+      <h2><span class="l1">Хотите собаку?</span> <span class="l2">Сначала поживите с ней понарошку.</span></h2>
+      <p class="status">Скоро на iPhone и Android</p>
+      <p>Вопросы или идеи? Пишите на <a href="mailto:support@preleap.app">support@preleap.app</a></p>
+    </section>
+  </main>
+  <footer>
+    <p class="fine">Preleap помогает подготовиться к решению. Режим, цены и события в нём — типичный пример. Они не заменяют консультацию специалиста, а цены — не предложение.</p>
+    <ul>
+      <li>© 2026 Preleap</li>
+      <li>Сначала проживи, потом решай</li>
+      <li><a href="mailto:support@preleap.app">support@preleap.app</a></li>
+    </ul>
+  </footer>
+</div>
+</body>
+</html>
